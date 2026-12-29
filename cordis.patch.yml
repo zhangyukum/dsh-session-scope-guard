@@ -1,0 +1,4 @@
+- insert:
+    - id: session-scope-guard
+      name: dsh-session-scope-guard
+      config: {}

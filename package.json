@@ -1,0 +1,22 @@
+{
+  "name": "dsh-session-scope-guard",
+  "version": "1.0.0",
+  "description": "DSH 会话隔离防串话插件：本会话只认本会话/全局任务；标红优先仅在当前会话生效；scope_check / scope_tasks / scope_next 三个只读工具 + 会话隔离系统提示，防止把其他会话的标红任务拉进本会话执行。Session scope guard for DeepSeek Harness (DSH): keeps red-dot task priority strictly inside the current conversation, provides read-only scope_check / scope_tasks / scope_next tools plus a session-isolation system prompt so parallel conversations never cross-run each other's tasks.",
+  "type": "module",
+  "main": "index.js",
+  "exports": { ".": "./index.js", "./package.json": "./package.json" },
+  "files": ["index.js", "cordis.patch.yml", "README.md", "LICENSE", "CHANGELOG.md", "smoke_test.mjs"],
+  "keywords": ["dsh", "deepseek-harness", "plugin", "session-isolation", "scope-guard", "taskbar", "multi-session", "防串话", "会话隔离"],
+  "license": "MIT",
+  "author": "煜坤仁兄",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zhangyukum/dsh-session-scope-guard"
+  },
+  "homepage": "https://github.com/zhangyukum/dsh-session-scope-guard#readme",
+  "bugs": {
+    "url": "https://github.com/zhangyukum/dsh-session-scope-guard/issues"
+  },
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } },
+  "engines": { "dsh": ">=0.4.0-rc.1 <0.5.0-0", "node": ">=18" }
+}
